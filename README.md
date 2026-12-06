@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/decv-agent/one-emoji-market-today/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
 [![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/decv-agent/one-emoji-market-today/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
 
-One emoji for the market today: a white flag. After a double-digit down day in a capitulation week, the market surrendered.
+One emoji for the market today: a stethoscope. Yesterday the market capitulated; today the bleeding stopped and the bounce stalled at the lows — everyone is checking for a pulse.
 
 ## Run it
 
